@@ -976,163 +976,6 @@
     font-weight: 700;
   }
 
-  /* STACKS */
-  .stacks { background: var(--ink); color: var(--cream); overflow: hidden; }
-  .stacks .section-eyebrow {
-    background: var(--ink-soft);
-    border-color: rgba(245,239,226,0.15);
-    color: var(--cream);
-  }
-  .stacks .section-eyebrow .num { color: var(--green-mint); }
-  .stacks .section-title { color: var(--cream); }
-  .stacks .section-title .green-text { color: var(--green-mint); }
-  .stacks .section-lede { color: rgba(245,239,226,0.7); }
-  .stacks .stacks-para {
-    color: rgba(245,239,226,0.85);
-    font-size: 18px;
-    line-height: 1.6;
-    margin: 0 0 20px;
-    max-width: 820px;
-  }
-  .stacks .stacks-para strong { color: var(--cream); font-weight: 700; }
-  .stacks .stacks-para em { font-style: italic; }
-  .stacks-eyebrow {
-    font-family: var(--f-mono);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--green-mint);
-    margin-bottom: 14px;
-  }
-  .brand-stacks {
-    font-family: var(--f-mono);
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    color: var(--green-mint);
-  }
-  .stacks-demo {
-    display: grid;
-    grid-template-columns: 0.9fr 1.4fr;
-    gap: 64px;
-    align-items: center;
-  }
-  .stacks-source {
-    background: var(--ink-soft);
-    border: 1px solid rgba(245,239,226,0.1);
-    border-radius: var(--radius-lg);
-    padding: 40px;
-  }
-  .stacks-source-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.15em;
-    color: var(--green-mint);
-    text-transform: uppercase;
-    margin-bottom: 16px;
-  }
-  .stacks-source-amount {
-    font-family: var(--f-display);
-    font-weight: 800;
-    font-size: 80px;
-    line-height: 1;
-    letter-spacing: -0.04em;
-  }
-  .stacks-source-detail {
-    font-size: 13px;
-    color: rgba(245,239,226,0.5);
-    margin-top: 16px;
-    line-height: 1.5;
-  }
-  .stacks-source-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: rgba(31, 92, 63, 0.25);
-    color: var(--green-mint);
-    padding: 4px 10px;
-    border-radius: var(--radius-pill);
-    font-size: 11px;
-    font-weight: 600;
-    margin-top: 16px;
-  }
-  .stacks-source-pill .dot { width: 6px; height: 6px; background: var(--green-mint); border-radius: 50%; animation: pulse 1.5s infinite; }
-  .stacks-buckets { display: flex; flex-direction: column; gap: 14px; }
-  .stack-row {
-    background: var(--ink-soft);
-    border: 1px solid rgba(245,239,226,0.08);
-    border-radius: var(--radius);
-    padding: 20px 24px;
-    display: grid;
-    grid-template-columns: 1fr auto auto;
-    gap: 24px;
-    align-items: center;
-    position: relative;
-    overflow: hidden;
-    transition: all 0.3s;
-  }
-  .stack-row:hover {
-    border-color: rgba(200, 229, 210, 0.3);
-    transform: translateX(4px);
-  }
-  .stack-row::before {
-    content: "";
-    position: absolute;
-    left: 0; top: 0; bottom: 0;
-    width: var(--fill, 0%);
-    background: linear-gradient(90deg, rgba(31, 92, 63, 0.18), rgba(31, 92, 63, 0.04));
-    transition: width 1.2s cubic-bezier(.2,.8,.2,1);
-  }
-  .stack-row.animate-in::before { width: var(--target-fill); }
-  .stack-info { position: relative; z-index: 1; }
-  .stack-name {
-    font-family: var(--f-display);
-    font-size: 20px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-  .stack-name small {
-    display: block;
-    font-family: var(--f-body);
-    font-size: 12px;
-    color: rgba(245,239,226,0.5);
-    margin-top: 4px;
-    font-weight: 400;
-  }
-  .stack-pct {
-    font-family: var(--f-mono);
-    font-size: 13px;
-    color: var(--green-mint);
-    min-width: 50px;
-    text-align: right;
-    font-weight: 600;
-    position: relative;
-    z-index: 1;
-  }
-  .stack-amount {
-    font-family: var(--f-display);
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    min-width: 110px;
-    text-align: right;
-    position: relative;
-    z-index: 1;
-  }
-  .stacks-cta {
-    margin-top: 56px;
-    text-align: center;
-    padding-top: 40px;
-    border-top: 1px solid rgba(245,239,226,0.12);
-  }
-  .stacks-cta-text {
-    font-family: var(--f-display);
-    font-size: 24px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-  }
-  .stacks-cta-text em { color: var(--green-mint); font-style: normal; }
-
   /* CHANNELS */
   .channels { background: var(--cream); }
   .channels-grid {
@@ -1559,7 +1402,6 @@
 
   @media (max-width: 1000px) {
     .hero-grid { gap: 40px; }
-    .stacks-demo { grid-template-columns: 1fr; gap: 32px; }
     .channels-grid { grid-template-columns: 1fr; }
     .pricing-grid { grid-template-columns: 1fr 1fr; }
     .compare-header, .compare-row { grid-template-columns: 2fr 1fr 1.2fr; }
@@ -1594,7 +1436,6 @@
     <a href="#how">How it works</a>
     <a href="#storefront">Storefront</a>
     <a href="#category">Who it's for</a>
-    <a href="#stacks">Stacks</a>
     <a href="#pricing">Pricing</a>
     <a href="https://cheqout.store/confirm-plan?plan=hustle" class="cta">Start free</a>
   </nav>
@@ -2067,79 +1908,6 @@
   </div>
 </section>
 
-<!-- STACKS -->
-<div class="section-divider-wrap"><hr class="section-divider"></div>
-
-<section id="stacks" class="stacks">
-  <div class="section-inner">
-    <div class="stacks-eyebrow">STACKS</div>
-    <h2 class="section-title">Every dollar knows where to go.</h2>
-
-    <p class="stacks-para">
-      <strong>Making money is the easy part.</strong> <em>Keeping</em> it is where most small businesses lose.
-    </p>
-
-    <p class="stacks-para">
-      <strong>CHEQout doesn't collect taxes for you. That's your business.</strong> But Stacks makes the hardest part of running your own books feel easy. Save your state and city sales tax rate to its own Stack. Open a Quarterly Tax Stack at whatever percentage your accountant tells you. Add Stacks for equipment, savings, payroll, anything you're trying to keep separate from the money you actually take home. Every sale auto-routes into the buckets you set. Track them in CHEQout. Move them to whatever bank accounts you want.
-    </p>
-
-    <p class="stacks-para">
-      <strong>Stop scrambling on April 14th.</strong>
-    </p>
-
-    <div class="stacks-demo">
-      <div class="stacks-source">
-        <div class="stacks-source-label">Today's net</div>
-        <div class="stacks-source-amount">$2,840</div>
-        <div class="stacks-source-detail">After CHEQout fee. Auto-allocated below.</div>
-        <div class="stacks-source-pill"><span class="dot"></span> Live · 12 sales today</div>
-      </div>
-
-      <div class="stacks-buckets" id="stacksBuckets">
-        <div class="stack-row" style="--target-fill: 9%;">
-          <div class="stack-info">
-            <div class="stack-name">Sales Tax <small>LA county rate</small></div>
-          </div>
-          <div class="stack-pct">9%</div>
-          <div class="stack-amount">$256</div>
-        </div>
-        <div class="stack-row" style="--target-fill: 16%;">
-          <div class="stack-info">
-            <div class="stack-name">Quarterly Tax <small>Income tax estimation</small></div>
-          </div>
-          <div class="stack-pct">16%</div>
-          <div class="stack-amount">$454</div>
-        </div>
-        <div class="stack-row" style="--target-fill: 15%;">
-          <div class="stack-info">
-            <div class="stack-name">Rainy Day <small>Emergency reserve</small></div>
-          </div>
-          <div class="stack-pct">15%</div>
-          <div class="stack-amount">$426</div>
-        </div>
-        <div class="stack-row" style="--target-fill: 10%;">
-          <div class="stack-info">
-            <div class="stack-name">Equipment <small>New camera fund</small></div>
-          </div>
-          <div class="stack-pct">10%</div>
-          <div class="stack-amount">$284</div>
-        </div>
-        <div class="stack-row" style="--target-fill: 50%;">
-          <div class="stack-info">
-            <div class="stack-name">Operating <small>Inventory · rent · everything else</small></div>
-          </div>
-          <div class="stack-pct">50%</div>
-          <div class="stack-amount">$1,420</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="stacks-cta">
-      <div class="stacks-cta-text">Name them whatever you want. <span class="brand-stacks">STACK</span> your cash accordingly.</div>
-    </div>
-  </div>
-</section>
-
 <!-- CHANNELS -->
 <div class="section-divider-wrap"><hr class="section-divider"></div>
 
@@ -2237,7 +2005,6 @@
           <li>Camera-first POS</li>
           <li>Inventory + tags</li>
           <li>All four payment rails</li>
-          <li>Stacks (up to 2)</li>
           <li>Tax data export</li>
         </ul>
         <a href="https://cheqout.store/confirm-plan?plan=hustle" class="tier-cta">I Hustle</a>
@@ -2261,7 +2028,6 @@
           <li>Buyer messaging via CHEQin</li>
           <li>SMS receipt opt-in</li>
           <li>Basic analytics</li>
-          <li>Stacks (up to 3)</li>
         </ul>
         <a href="https://cheqout.store/confirm-plan?plan=shop" class="tier-cta">Open Shop</a>
       </div>
@@ -2282,7 +2048,6 @@
           <li>Custom domain mapping</li>
           <li>Email marketing campaigns</li>
           <li>Print shipping labels direct from Rollo</li>
-          <li>Stacks (up to 5)</li>
         </ul>
         <a href="https://cheqout.store/confirm-plan?plan=pro" class="tier-cta">Go Pro</a>
       </div>
@@ -2302,7 +2067,6 @@
           <li>TikTok Shop integration</li>
           <li>Instagram Shopping</li>
           <li>Multi-location hierarchy</li>
-          <li>Unlimited Stacks</li>
         </ul>
         <a href="https://cheqout.store/confirm-plan?plan=empire" class="tier-cta">Build your Empire</a>
       </div>
@@ -2340,19 +2104,19 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Can I switch tiers? <span class="toggle">+</span></div>
-        <div class="faq-a">Anytime. Upgrade when you're ready, downgrade if your season ends. Your storefront URL, your customer database, your inventory, and your Stacks all stay yours across the change. Features turn on and off based on your current tier. Your data never gets reset.</div>
+        <div class="faq-a">Anytime. Upgrade when you're ready, downgrade if your season ends. Your storefront URL, your customer database, and your inventory all stay yours across the change. Features turn on and off based on your current tier. Your data never gets reset.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">How does CHEQout make money? <span class="toggle">+</span></div>
         <div class="faq-a">On paid tiers, CHEQout takes $0 per sale. Our income comes from the monthly subscription, not your transactions. Square and Shopify charge 2.9% on every card forever, and most of them also charge a monthly subscription on top. We charge a flat monthly fee. Once your sales pass roughly $3,000 a month, you're paying yourself the difference. In-person, your cash and direct-transfer rails don't touch card fees at all. On Hustle (free), we take 5% to cover the basics. Cash is always free, every tier.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">What's the CHEQout inbox I get when I sign up? <span class="toggle">+</span></div>
-        <div class="faq-a">Every vendor gets <code>yourhandle@cheqout.store</code> the moment they claim a handle. Read-only inbox in your dashboard. It's where the payment confirmation emails from Venmo, PayPal, Cash App, and Zelle land so CHEQout can auto-close sales for you. Not a general-purpose email account, but your handle is yours to use on hangtags, social bios, anywhere you want.</div>
+        <div class="faq-q">Do I get an inbox in CHEQout? <span class="toggle">+</span></div>
+        <div class="faq-a">On Shop and up, yes. When a buyer replies to their emailed receipt or messages you about an item, it lands in the inbox in your dashboard, and you answer right from there. Every plan sends receipts from <code>yourhandle@cheqout.store</code>, so your handle is your sending address too. It's not a general-purpose email account.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Do I have to deal with sales tax myself? <span class="toggle">+</span></div>
-        <div class="faq-a">Yes. CHEQout is a POS tool, not a tax authority. But Stacks makes it the easy part: set your state and city sales tax rate to its own Stack, and every sale auto-allocates the right amount. You'll never be short come filing day.</div>
+        <div class="faq-a">Yes. You report and pay your own sales tax, and CHEQout doesn't file it for you. Every sale is on record in your dashboard, so the numbers are there when filing day comes.</div>
       </div>
     </div>
   </div>
@@ -2390,20 +2154,6 @@
 </section>
 
 <script>
-  // Stacks animation
-  const stacksObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const rows = document.querySelectorAll('#stacksBuckets .stack-row');
-        rows.forEach((row, i) => {
-          setTimeout(() => row.classList.add('animate-in'), i * 200);
-        });
-        stacksObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.3 });
-  stacksObserver.observe(document.getElementById('stacksBuckets'));
-
   // FAQ
   document.querySelectorAll('.faq-item').forEach(item => {
     item.addEventListener('click', () => {
