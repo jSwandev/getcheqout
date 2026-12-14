@@ -993,6 +993,7 @@
     position: relative;
     overflow: hidden;
   }
+  .channel-card-wide { grid-column: 1 / -1; }
   .channel-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 20px 40px -16px rgba(0,0,0,0.12);
@@ -1076,9 +1077,10 @@
   .pricing { background: var(--cream-soft); }
   .pricing-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
-    margin-top: 16px;
+    margin: 16px auto 0;
+    max-width: 760px;
   }
   .tier {
     background: var(--cream-card);
@@ -1455,7 +1457,7 @@
       </h1>
       <div class="hero-kicker">Your phone IS your POS.</div>
       <p class="hero-sub">
-        CHEQout is the POS for independent vendors: the weekend pop-up hustler, the veteran flea market seller, the brick-and-mortar vintage shop. <strong>Camera-first. AI-powered. Hardware-free.</strong> Point your camera. AI does the data entry. You confirm and publish. 12 items or 12,000, you can finally run your store like you mean it. Four tiers: <strong>Hustle</strong>, <strong>Shop</strong>, <strong>Pro</strong>, <strong>Empire</strong>. It's time to CHEQout.
+        CHEQout is the POS for independent vendors: the weekend pop-up hustler, the veteran flea market seller, the brick-and-mortar vintage shop. <strong>Camera-first. AI-powered. Hardware-free.</strong> Point your camera. AI does the data entry. You confirm and publish. 12 items or 12,000, you can finally run your store like you mean it. Two plans: <strong>Hustle</strong>, free, and <strong>Shop</strong>, $19 a month. It's time to CHEQout.
       </p>
       <div class="hero-ctas">
         <a href="#pricing" class="btn btn-primary">Open your store <span class="arrow">→</span></a>
@@ -1486,7 +1488,7 @@
       </p>
 
       <p class="category-para">
-        <strong>And every sale becomes a returning customer.</strong> At checkout, buyers enter their phone and email. The phone becomes their login next time. A receipt hits their inbox with a link straight back to your store. <em>(Shop tier and up: email them when your next pop-up drops or new finds hit your store.)</em>
+        <strong>And every sale becomes a returning customer.</strong> At checkout, buyers enter their phone and email. The phone becomes their login next time. A receipt hits their inbox with a link straight back to your store. <em>(On Shop: email them when your next pop-up drops or new finds hit your store.)</em>
       </p>
     </div>
   </div>
@@ -1841,7 +1843,7 @@
     </p>
 
     <p class="set-your-price-para">
-      CHEQout just does it transparently. On a card sale, the buyer sees the actual price plus Stripe's 2.9% + 30¢ processing, clearly broken out at checkout. They can also pick cash and skip it entirely, or use Venmo / Zelle / PayPal / Cash App where the vendor pays no platform fee on Shop / Pro / Empire tiers.
+      CHEQout just does it transparently. On a card sale, the buyer sees the actual price plus Stripe's 2.9% + 30¢ processing, clearly broken out at checkout. They can also pick cash and skip it entirely, or use Venmo / Zelle / PayPal / Cash App where the vendor pays no platform fee on the Shop plan.
     </p>
 
     <p class="set-your-price-para">
@@ -1872,7 +1874,7 @@
             <div class="storefront-point-num">ii.</div>
             <div>
               <h4>yourname.cheqout.store</h4>
-              <p>With Shop tier or higher, your storefront goes live the moment you have an item. Put it on your Instagram bio, your hangtags, the back of your business card. People shop with you when they get home.</p>
+              <p>On the Shop plan, your storefront goes live the moment you have an item. Put it on your Instagram bio, your hangtags, the back of your business card. People shop with you when they get home.</p>
             </div>
           </div>
           <div class="storefront-point">
@@ -1892,7 +1894,7 @@
         </div>
 
         <div class="storefront-tier-pill-wrap">
-          <span class="tier-tag-pill">SHOP TIER AND UP</span>
+          <span class="tier-tag-pill">SHOP PLAN</span>
         </div>
       </div>
 
@@ -1924,7 +1926,7 @@
           <div class="channel-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
           </div>
-          <div class="channel-tag">Every tier</div>
+          <div class="channel-tag">Both plans</div>
         </div>
         <div class="channel-name">In-person POS</div>
         <div class="channel-desc">Hardware-free phone-to-phone checkout. Booth, shop, show, anywhere there's cell signal. Buyer scans your QR, picks how to pay, you're paid.</div>
@@ -1936,34 +1938,22 @@
           <div class="channel-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           </div>
-          <div class="channel-tag">Shop tier and up</div>
+          <div class="channel-tag">Shop plan</div>
         </div>
         <div class="channel-name">Your storefront</div>
-        <div class="channel-desc">Your own shopping site at yourname.cheqout.store. Goes live the moment you log your first item. Custom domain mapping at Pro and above.</div>
+        <div class="channel-desc">Your own shopping site at yourname.cheqout.store. Goes live the moment you log your first item.</div>
         <div class="pulse-line"></div>
       </div>
 
-      <div class="channel-card">
-        <div class="channel-card-header">
-          <div class="channel-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
-          </div>
-          <div class="channel-tag empire">Empire</div>
-        </div>
-        <div class="channel-name">TikTok Shop</div>
-        <div class="channel-desc">One capture, live on TikTok Shop. Sales reconcile to your CHEQout dashboard. You never log into TikTok Seller Center.</div>
-        <div class="pulse-line"></div>
-      </div>
-
-      <div class="channel-card">
+      <div class="channel-card channel-card-wide">
         <div class="channel-card-header">
           <div class="channel-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
           </div>
-          <div class="channel-tag empire">Empire</div>
+          <div class="channel-tag">Shop plan</div>
         </div>
-        <div class="channel-name">Instagram Shopping</div>
-        <div class="channel-desc">Same capture, live on Instagram. Tap-to-buy on your IG feed without the cross-listing chore.</div>
+        <div class="channel-name">Your Instagram</div>
+        <div class="channel-desc">Put your store link in your Instagram bio and stories. Followers tap it, land on your storefront, and buy the piece they just saw.</div>
         <div class="pulse-line"></div>
       </div>
     </div>
@@ -1975,7 +1965,7 @@
   <div class="black-banner-inner">
     <div class="black-banner-line">Other platforms make you sync inventory across five tabs.</div>
     <div class="black-banner-line black-banner-line-2">We do it from one photo.</div>
-    <a href="#pricing" class="btn btn-primary" style="background: var(--green-mint); color: var(--ink); margin-top: 18px;">See Empire tier <span class="arrow">→</span></a>
+    <a href="#pricing" class="btn btn-primary" style="background: var(--green-mint); color: var(--ink); margin-top: 18px;">See pricing <span class="arrow">→</span></a>
   </div>
 </section>
 
@@ -1984,9 +1974,9 @@
 <!-- PRICING -->
 <section id="pricing" class="pricing">
   <div class="section-inner">
-    <h2 class="section-title">Four tiers.<br><span class="green-text"><em>No surprises.</em></span></h2>
+    <h2 class="section-title">Two plans.<br><span class="green-text"><em>No surprises.</em></span></h2>
     <p class="section-lede">
-      Start free. Pay nothing until you're ready for more. Cash is free at every tier. Digital and card are free on every paid tier. Only Hustle has a platform fee. Card always shows Stripe's processing as a separate line. No hidden math. And on Pro and up: send marketing campaigns to the customers you've earned, direct: no algorithm, no ad spend.
+      Start free. Pay nothing until you're ready for more. Cash is free on both plans. Venmo, Zelle, PayPal and Cash App are free on Shop. Only Hustle has a platform fee. Card always shows Stripe's processing as a separate line. No hidden math. And on Shop: email the customers you've earned, direct: no algorithm, no ad spend.
     </p>
 
     <div class="pricing-grid">
@@ -2010,10 +2000,10 @@
         <a href="https://cheqout.store/confirm-plan?plan=hustle" class="tier-cta">I Hustle</a>
       </div>
 
-      <div class="tier mint-border">
+      <div class="tier featured">
         <div class="tier-name">Shop</div>
-        <div class="tier-who">You want presence between events.</div>
-        <div class="tier-price">$89<small>/mo</small></div>
+        <div class="tier-who">You want a store between events.</div>
+        <div class="tier-price">$19<small>/mo</small></div>
         <div class="tier-description">Claim your store at yourname.cheqout.store. Sell while you sleep.</div>
         <div class="tier-fee-table">
           <div class="tier-fee-row"><span class="tier-fee-label">Cash</span><span class="tier-fee-value free">Free</span></div>
@@ -2024,51 +2014,14 @@
         <ul class="tier-feature-list">
           <li>Everything in Hustle</li>
           <li>yourname.cheqout.store</li>
-          <li>Background removal on photos</li>
-          <li>Buyer messaging via CHEQin</li>
+          <li>White or black background photos, unlimited</li>
+          <li>50 AI photos a month</li>
+          <li>Holds and buyer messages</li>
+          <li>Email your customers</li>
           <li>SMS receipt opt-in</li>
           <li>Basic analytics</li>
         </ul>
         <a href="https://cheqout.store/confirm-plan?plan=shop" class="tier-cta">Open Shop</a>
-      </div>
-
-      <div class="tier popular">
-        <div class="tier-name">Pro</div>
-        <div class="tier-who">This is your livelihood. You run it like one.</div>
-        <div class="tier-price">$149<small>/mo</small></div>
-        <div class="tier-fee-table">
-          <div class="tier-fee-row"><span class="tier-fee-label">Cash</span><span class="tier-fee-value free">Free</span></div>
-          <div class="tier-fee-row"><span class="tier-fee-label">Venmo · Zelle · etc</span><span class="tier-fee-value free">Free</span></div>
-          <div class="tier-fee-row"><span class="tier-fee-label">Card (Stripe only)</span><span class="tier-fee-value">2.9%</span></div>
-        </div>
-        <p class="tier-fee-note">Buyer pays card processing (2.9% + 30¢)</p>
-        <ul class="tier-feature-list">
-          <li>Everything in Shop</li>
-          <li>Ghost mannequin + editorial AI scenes</li>
-          <li>Custom domain mapping</li>
-          <li>Email marketing campaigns</li>
-          <li>Print shipping labels direct from Rollo</li>
-        </ul>
-        <a href="https://cheqout.store/confirm-plan?plan=pro" class="tier-cta">Go Pro</a>
-      </div>
-
-      <div class="tier featured">
-        <div class="tier-name">Empire</div>
-        <div class="tier-who">The whole operation, one capture.</div>
-        <div class="tier-price">$299<small>/mo</small></div>
-        <div class="tier-fee-table">
-          <div class="tier-fee-row"><span class="tier-fee-label">Cash</span><span class="tier-fee-value free">Free</span></div>
-          <div class="tier-fee-row"><span class="tier-fee-label">Venmo · Zelle · etc</span><span class="tier-fee-value free">Free</span></div>
-          <div class="tier-fee-row"><span class="tier-fee-label">Card (Stripe only)</span><span class="tier-fee-value">2.9%</span></div>
-        </div>
-        <p class="tier-fee-note">Buyer pays card processing (2.9% + 30¢)</p>
-        <ul class="tier-feature-list">
-          <li>Everything in Pro</li>
-          <li>TikTok Shop integration</li>
-          <li>Instagram Shopping</li>
-          <li>Multi-location hierarchy</li>
-        </ul>
-        <a href="https://cheqout.store/confirm-plan?plan=empire" class="tier-cta">Build your Empire</a>
       </div>
     </div>
   </div>
@@ -2084,15 +2037,15 @@
     <div class="faq-list">
       <div class="faq-item open">
         <div class="faq-q">Is cash really free, or is there a catch? <span class="toggle">+</span></div>
-        <div class="faq-a">No catch. Cash is 0% on every tier: Hustle, Shop, Pro, and Empire. When a buyer taps Cash, your phone confirms the handshake, the sale is recorded, and you keep every dollar. We made cash the loss leader on purpose: fewer sellers dodge logging it, so your inventory stays accurate across every channel.</div>
+        <div class="faq-a">No catch. Cash is 0% on both plans, Hustle and Shop. When a buyer taps Cash, your phone confirms the handshake, the sale is recorded, and you keep every dollar. We made cash the loss leader on purpose: fewer sellers dodge logging it, so your inventory stays accurate across every channel.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Why does the buyer pay card processing fees on CHEQout? <span class="toggle">+</span></div>
-        <div class="faq-a">Because that's how every gas station, every restaurant card-minimum, and every airline already handles it. Card processing is a real cost. Stripe charges 2.9% + 30¢ per swipe and we never absorb it. The buyer sees that cost transparently at checkout and has three cheaper alternatives: cash (always free), or Venmo / Zelle / PayPal / Cash App (free on Shop, Pro, and Empire). Vendors don't lose margin to silent fees, and buyers know exactly what they're paying for.</div>
+        <div class="faq-a">Because that's how every gas station, every restaurant card-minimum, and every airline already handles it. Card processing is a real cost. Stripe charges 2.9% + 30¢ per swipe and we never absorb it. The buyer sees that cost transparently at checkout and has three cheaper alternatives: cash (always free), or Venmo / Zelle / PayPal / Cash App (free on Shop). Vendors don't lose margin to silent fees, and buyers know exactly what they're paying for.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Why does card cost more than the other rails? <span class="toggle">+</span></div>
-        <div class="faq-a">Because card actually costs more to run. Stripe charges 2.9% + 30¢ to process every card transaction. That fee exists whether anyone hides it or not. Most POS apps pull it quietly out of your pocket. We pass it through to the customer paying card, so the customer who chooses a cheaper rail (cash, Venmo, Zelle, PayPal, Cash App) actually pays less. On Hustle, there's a 5% platform fee on top of Stripe; on Shop, Pro, and Empire, it's just Stripe.</div>
+        <div class="faq-a">Because card actually costs more to run. Stripe charges 2.9% + 30¢ to process every card transaction. That fee exists whether anyone hides it or not. Most POS apps pull it quietly out of your pocket. We pass it through to the customer paying card, so the customer who chooses a cheaper rail (cash, Venmo, Zelle, PayPal, Cash App) actually pays less. On Hustle, there's a 5% platform fee on top of Stripe; on Shop, it's just Stripe.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">How does the gross-up actually work? <span class="toggle">+</span></div>
@@ -2100,15 +2053,15 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Do I need any hardware? <span class="toggle">+</span></div>
-        <div class="faq-a">No card reader, no countertop terminal, no docking station. Just your phone with cell signal. Pro and Empire vendors can add a Rollo label printer for one-tap shipping labels on online orders. That's optional, and there's no other hardware in the stack.</div>
+        <div class="faq-a">No card reader, no countertop terminal, no docking station. Just your phone with cell signal. That's the whole setup.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">Can I switch tiers? <span class="toggle">+</span></div>
-        <div class="faq-a">Anytime. Upgrade when you're ready, downgrade if your season ends. Your storefront URL, your customer database, and your inventory all stay yours across the change. Features turn on and off based on your current tier. Your data never gets reset.</div>
+        <div class="faq-q">Can I switch plans? <span class="toggle">+</span></div>
+        <div class="faq-a">Anytime. Upgrade when you're ready, downgrade if your season ends. Your storefront URL, your customer database, and your inventory all stay yours across the change. Features turn on and off based on your current plan. Your data never gets reset.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">How does CHEQout make money? <span class="toggle">+</span></div>
-        <div class="faq-a">On paid tiers, CHEQout takes $0 per sale. Our income comes from the monthly subscription, not your transactions. Square and Shopify charge 2.9% on every card forever, and most of them also charge a monthly subscription on top. We charge a flat monthly fee. Once your sales pass roughly $3,000 a month, you're paying yourself the difference. In-person, your cash and direct-transfer rails don't touch card fees at all. On Hustle (free), we take 5% to cover the basics. Cash is always free, every tier.</div>
+        <div class="faq-a">On Shop, CHEQout takes $0 per sale: you pay $19 a month and keep the rest. On Hustle (free), we take 5% on Venmo, Zelle, PayPal, Cash App and card to cover the basics, so Shop pays for itself once you take about $380 a month in those. Square and Shopify charge 2.9% on every card, and most of them also charge a monthly subscription on top. In person, your cash and direct-transfer rails don't touch card fees at all. Cash is always free, on both plans.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Do I get an inbox in CHEQout? <span class="toggle">+</span></div>
