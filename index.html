@@ -993,6 +993,7 @@
     position: relative;
     overflow: hidden;
   }
+  .channel-card-wide { grid-column: 1 / -1; }
   .channel-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 20px 40px -16px rgba(0,0,0,0.12);
@@ -1943,27 +1944,15 @@
         <div class="pulse-line"></div>
       </div>
 
-      <div class="channel-card">
-        <div class="channel-card-header">
-          <div class="channel-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
-          </div>
-          <div class="channel-tag empire">Empire</div>
-        </div>
-        <div class="channel-name">TikTok Shop</div>
-        <div class="channel-desc">One capture, live on TikTok Shop. Sales reconcile to your CHEQout dashboard. You never log into TikTok Seller Center.</div>
-        <div class="pulse-line"></div>
-      </div>
-
-      <div class="channel-card">
+      <div class="channel-card channel-card-wide">
         <div class="channel-card-header">
           <div class="channel-icon">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
           </div>
-          <div class="channel-tag empire">Empire</div>
+          <div class="channel-tag">Shop tier and up</div>
         </div>
-        <div class="channel-name">Instagram Shopping</div>
-        <div class="channel-desc">Same capture, live on Instagram. Tap-to-buy on your IG feed without the cross-listing chore.</div>
+        <div class="channel-name">Your Instagram</div>
+        <div class="channel-desc">Put your store link in your Instagram bio and stories. Followers tap it, land on your storefront, and buy the piece they just saw.</div>
         <div class="pulse-line"></div>
       </div>
     </div>
@@ -1975,7 +1964,7 @@
   <div class="black-banner-inner">
     <div class="black-banner-line">Other platforms make you sync inventory across five tabs.</div>
     <div class="black-banner-line black-banner-line-2">We do it from one photo.</div>
-    <a href="#pricing" class="btn btn-primary" style="background: var(--green-mint); color: var(--ink); margin-top: 18px;">See Empire tier <span class="arrow">→</span></a>
+    <a href="#pricing" class="btn btn-primary" style="background: var(--green-mint); color: var(--ink); margin-top: 18px;">See pricing <span class="arrow">→</span></a>
   </div>
 </section>
 
@@ -2047,7 +2036,6 @@
           <li>Ghost mannequin + editorial AI scenes</li>
           <li>Custom domain mapping</li>
           <li>Email marketing campaigns</li>
-          <li>Print shipping labels direct from Rollo</li>
         </ul>
         <a href="https://cheqout.store/confirm-plan?plan=pro" class="tier-cta">Go Pro</a>
       </div>
@@ -2064,8 +2052,6 @@
         <p class="tier-fee-note">Buyer pays card processing (2.9% + 30¢)</p>
         <ul class="tier-feature-list">
           <li>Everything in Pro</li>
-          <li>TikTok Shop integration</li>
-          <li>Instagram Shopping</li>
           <li>Multi-location hierarchy</li>
         </ul>
         <a href="https://cheqout.store/confirm-plan?plan=empire" class="tier-cta">Build your Empire</a>
@@ -2100,7 +2086,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Do I need any hardware? <span class="toggle">+</span></div>
-        <div class="faq-a">No card reader, no countertop terminal, no docking station. Just your phone with cell signal. Pro and Empire vendors can add a Rollo label printer for one-tap shipping labels on online orders. That's optional, and there's no other hardware in the stack.</div>
+        <div class="faq-a">No card reader, no countertop terminal, no docking station. Just your phone with cell signal. That's the whole setup.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Can I switch tiers? <span class="toggle">+</span></div>
